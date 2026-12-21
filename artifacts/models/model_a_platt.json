@@ -1,0 +1,13 @@
+{
+  "fitted_on_split": "model_val",
+  "n_val_rows": 5082,
+  "coef": 1.0265568465211434,
+  "intercept": 0.5882428648113389,
+  "threshold_raw": 0.062067359685897834,
+  "threshold_cal": 0.09981075896810752,
+  "threshold_cal_raised_for_fpr": true,
+  "val_logloss_raw": 0.17183283366886848,
+  "val_logloss_cal": 0.16719585055110459,
+  "single_call_overhead_us": 14.292959996964782,
+  "single_call_overhead_ms": 0.014292959996964782
+}

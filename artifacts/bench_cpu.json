@@ -1,0 +1,60 @@
+{
+  "device": "cpu",
+  "param_device_checked": "cpu",
+  "hardware": {
+    "cpu_model": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+    "physical_cores": 8,
+    "logical_cores": 16,
+    "torch_num_threads": 8,
+    "ram_total_gb": 31.31,
+    "ram_available_gb": 12.42,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.7",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3"
+  },
+  "model_a_threshold": 0.062067359685897834,
+  "cold_start_ms": 30.726499971933663,
+  "single_record": {
+    "regime": "single_record",
+    "batch_size": 1,
+    "sample_size_per_pass": 1000,
+    "passes": 3,
+    "total_calls": 3000,
+    "success_rate": 1.0,
+    "p50_ms": 0.11180003639310598,
+    "p95_ms": 0.14300992479547853,
+    "mean_ms": 0.10070230047373722,
+    "decisions_per_sec": 9958.517752697497,
+    "decisions_per_sec_passes": [
+      7790.255168885225,
+      9380.044704257572,
+      12705.253384949694
+    ],
+    "peak_rss_mb": 259.7,
+    "peak_py_alloc_mb": 0.1,
+    "includes": "dict row preprocessing + tensor creation + forward + sigmoid + threshold decision"
+  },
+  "batched": {
+    "regime": "batched_64",
+    "batch_size": 64,
+    "sample_size_per_pass": 5919,
+    "passes": 3,
+    "total_rows_processed": 17757,
+    "success_rate": 1.0,
+    "batch_p50_ms": 1.6058000037446618,
+    "batch_p95_ms": 1.9907200126908715,
+    "batch_mean_ms": 1.612678138492462,
+    "decisions_per_sec": 37420.95554983447,
+    "decisions_per_sec_passes": [
+      35303.84327615319,
+      40484.19618487196,
+      36474.827188478266
+    ],
+    "peak_rss_mb": 259.89,
+    "peak_py_alloc_mb": 0.16,
+    "note": "batch_p50_ms and batch_p95_ms are per-batch times, NOT single-request latencies."
+  },
+  "parity_rows_saved": 12185
+}

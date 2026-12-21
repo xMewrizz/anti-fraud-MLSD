@@ -1,0 +1,59 @@
+{
+  "service": "local_fastapi_catboost",
+  "endpoint": "POST http://127.0.0.1:8765/score",
+  "model_version": "catboost-1.2.10-it211",
+  "billing_unit": "call",
+  "scenario_external_rate_rub_per_call": 0.5,
+  "api_cold_start_ms": 2205.6774999946356,
+  "parity_tuning_max_abs_diff": 9.8879238130678e-17,
+  "parity_tuning_pred_mismatches": 0,
+  "tuning_http": {
+    "sample_size": 5919,
+    "ok_count": 5919,
+    "error_count": 0,
+    "success_rate": 1.0,
+    "p50_ms": 1.500000013038516,
+    "p95_ms": 2.21641999669373,
+    "mean_ms": 1.6100755187986955,
+    "server_p50_ms": 0.4144000122323632,
+    "server_p95_ms": 0.6356000667437911,
+    "decisions_per_sec": 621.0888795738705,
+    "total_scenario_cost_rub": 2959.5
+  },
+  "all_eval_http": {
+    "sample_size": 12185,
+    "ok_count": 12185,
+    "error_count": 0,
+    "success_rate": 1.0,
+    "p50_ms": 1.5095999697223306,
+    "p95_ms": 2.2523200372233982,
+    "mean_ms": 1.6129455964050798,
+    "server_p50_ms": 0.4160999087616801,
+    "server_p95_ms": 0.6408800138160585,
+    "decisions_per_sec": 617.8798694376555,
+    "total_scenario_cost_rub": 6092.5
+  },
+  "cascade_e2e_300": {
+    "sample_size": 300,
+    "band_used_for_live_timing": [
+      0.02,
+      0.15
+    ],
+    "routed_to_b_count": 101,
+    "routed_to_b_share": 0.33666666666666667,
+    "e2e_p50_ms": 0.1018000184558332,
+    "e2e_p95_ms": 1.938229950610549,
+    "e2e_mean_ms": 0.6302193315544476,
+    "only_a_p95_ms": 0.13554997276514766,
+    "routed_a_plus_b_p95_ms": 2.7761999517679214,
+    "naive_sum_p95_ms": 2.3594299214892085,
+    "note": "Real live route timing (Model A on CPU + real HTTP call to Model B when in band). Summing p95(A)+p95(B) is statistically invalid."
+  },
+  "unknown_external_api_properties": [
+    "Real WAN network RTT and tail jitter between payment gateway and external vendor",
+    "Vendor rate limits, concurrency quotas, and burst throttling at peak traffic",
+    "Vendor SLA, availability, outage frequency, and cold-start spikes",
+    "Actual commercial pricing tiers, minimum monthly payment, FX rate changes",
+    "Legal/compliance permission to send payment metadata to a third-party API"
+  ]
+}

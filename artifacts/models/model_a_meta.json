@@ -1,0 +1,28 @@
+{
+  "architecture": "FraudMLP",
+  "in_dim": 75,
+  "hidden1": 64,
+  "hidden2": 32,
+  "dropout": 0.1,
+  "feature_columns": [
+    "TransactionAmt",
+    "ProductCD",
+    "card4",
+    "card6",
+    "P_emaildomain"
+  ],
+  "seed": 42,
+  "best_epoch": 3,
+  "best_val_bce": 0.17183281481266022,
+  "threshold": 0.062067359685897834,
+  "threshold_raised_for_fpr": true,
+  "val_roc_auc": 0.7558781643398886,
+  "val_pr_auc": 0.1271459897229436,
+  "val_logloss": 0.17183283366886848,
+  "versions": {
+    "python": "3.13.7",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3"
+  }
+}

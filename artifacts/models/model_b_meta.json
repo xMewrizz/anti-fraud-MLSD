@@ -1,0 +1,53 @@
+{
+  "model": "CatBoostClassifier",
+  "version": "1.2.10",
+  "base_feature_columns": [
+    "TransactionAmt",
+    "ProductCD",
+    "card4",
+    "card6",
+    "P_emaildomain"
+  ],
+  "derived_feature_columns": [
+    "TransactionAmt",
+    "ProductCD",
+    "card4",
+    "card6",
+    "P_emaildomain",
+    "log_amt",
+    "amt_cents",
+    "is_exact_int",
+    "amt_decimal_digits",
+    "prod_card6",
+    "prod_email"
+  ],
+  "cat_features": [
+    "ProductCD",
+    "card4",
+    "card6",
+    "P_emaildomain",
+    "prod_card6",
+    "prod_email"
+  ],
+  "params": {
+    "iterations": 1500,
+    "learning_rate": 0.03,
+    "depth": 6,
+    "l2_leaf_reg": 5,
+    "one_hot_max_size": 10,
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "random_seed": 42,
+    "early_stopping_rounds": 100,
+    "verbose": 200
+  },
+  "best_iteration": 211,
+  "platt_coef": 0.9579785415780152,
+  "platt_intercept": 0.5772846370881523,
+  "threshold": 0.08079539341574167,
+  "threshold_raised_for_fpr": true,
+  "val_roc_auc": 0.7626195215685372,
+  "val_pr_auc": 0.14109772532396733,
+  "val_logloss_raw": 0.17662504239126708,
+  "val_logloss_calibrated": 0.1677734914405327
+}

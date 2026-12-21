@@ -1,0 +1,25 @@
+# Raw datasets & archives
+data/
+train_transaction*
+*.zip
+
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & credentials
+.env
+*.key
+*.pem
+kaggle.json
+catboost_info/
+artifacts/kaggle_bundle/
+artifacts/hw3_split_ids.csv
+artifacts/split_ids.csv
+artifacts/model_b_http_journal.csv
+artifacts/preds_a_t4.csv
+artifacts/preds_a_cpu.csv
+artifacts/preds_tuning_ab.csv
